@@ -1,0 +1,12 @@
+{
+  "scriptFile": "Myfunapp-1.0-SNAPSHOT.jar",
+  "entryPoint": "com.function.Function.run",
+  "bindings": [
+    {
+      "name": "syncTimer",
+      "type": "timerTrigger",
+      "direction": "in",
+      "schedule": "0 */1 * * * *"
+    }
+  ]
+}
